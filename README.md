@@ -54,5 +54,3 @@ A fast, lightweight native desktop font manager (built in **Rust**) to preview, 
 
 - **Website:** https://yass-gfx.com/
 - **YouTube:** https://www.youtube.com/yassgfx
-- **Facebook:** https://www.facebook.com/yass.adv
-- **WhatsApp Support:** `00201555017913` — https://wa.me/201555017913
